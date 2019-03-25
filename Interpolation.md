@@ -1,5 +1,5 @@
 # Ablauf der Interpolation
-In diesem Kapitel wird gezeigt, wie mithilfe des *coms-projects* [[RP17]](Dokumentation/Quellenangaben) innerhalb einer Objekt-Klasse zwischen zwei Objekten interpoliert werden kann. In der darunter stehenden Erklärung werden weitere Details sowie die hierfür notwendigen Befehle beschrieben.
+In diesem Kapitel wird gezeigt, wie mithilfe des *coms-projects* [[RP17]](Quellenangaben) innerhalb einer Objekt-Klasse zwischen zwei Objekten interpoliert werden kann. In der darunter stehenden Erklärung werden weitere Details sowie die hierfür notwendigen Befehle beschrieben.
 
 ![Ablauf_Interpolation](resources/Ablauf_Interpolation.JPG)
 
@@ -74,7 +74,7 @@ Die finalen 3D-Modelle werden hierdurch in die Datei `lfmTest_4200_intpol_2_4__i
 
 **Visualisierung der Ergebnisse:** 
 
-Zur Visualisierung können die auf der Seite „[Entwicklungsverlauf](Dokumentation/Entwicklungsverlauf)“ beschriebenen Methoden zur Visualisierung von .npy-Dateien verwendet werden:
+Zur Visualisierung können die auf der Seite „[Entwicklungsverlauf](Entwicklungsverlauf)“ beschriebenen Methoden zur Visualisierung von .npy-Dateien verwendet werden:
 
 ```
 #meshlab (interactive)
