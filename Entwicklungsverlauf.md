@@ -275,3 +275,4 @@ Durch das Skript werden Keyframes für die Objekte angelegt, so dass alle 5 Fram
 Im folgenden Video ist eine solche Animation dargestellt:
 
 ![Blender Visualisierung](resources/partRotateChair3.mp4)
+[partRotateChair3.mp4](resources/partRotateChair3.mp4)
