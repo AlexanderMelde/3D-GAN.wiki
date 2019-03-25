@@ -59,7 +59,7 @@ Innerhalb des Dockerfiles werden die übergebenen Proxy-Parameter entgegengenomm
 Die bisher erarbeiteten Grundlagen sind Bestandteil aller drei Dockerfiles.
 
 ## 2.3) Installation von Torch
-Für den Ansatz *3dgan-release* [[WU16]](Dokumentation/Quellenangaben) ist eine Installation von Torch erforderlich. Der folgende Abschnitt bezieht sich daher auf das Dockerfile *lfm_base*.
+Für den Ansatz *3dgan-release* [[WU16]](Quellenangaben) ist eine Installation von Torch erforderlich. Der folgende Abschnitt bezieht sich daher auf das Dockerfile *lfm_base*.
 Die Installation von Torch soll vollständig innerhalb des Dockerfiles geschehen. 
 
 Grundsätzlich wurden die Schritte des [Getting Started Guide](http://torch.ch/docs/getting-started.html) von Torch verwendet. Für das verwendete System mussten die folgenden Anpassungen vorgenommen werden.
@@ -72,10 +72,10 @@ Grundsätzlich wurden die Schritte des [Getting Started Guide](http://torch.ch/d
 
 Die einzelnen Befehle zur Umsetzung der genannten Lösungsvorschläge können im Dockerfile nachgelesen werden.
 
-Mit dem bis zu dieser Stelle entwickelten Dockerfile konnten die Experimente des *3dgan-release* [[WU16]](Dokumentation/Quellenangaben) erfolgreich durchgeführt werden, die generierten Ergebnisse können aber noch nicht visualisiert werden.
+Mit dem bis zu dieser Stelle entwickelten Dockerfile konnten die Experimente des *3dgan-release* [[WU16]](Quellenangaben) erfolgreich durchgeführt werden, die generierten Ergebnisse können aber noch nicht visualisiert werden.
 
 ## 2.4) Exkurs: Installation von 3dgan-release ohne Docker und Proxy
-Für eine reine Installation von *3dgan-release* [[WU16]](Dokumentation/Quellenangaben) auf einem freien Rechner mit Ubuntu 18.04 ist grundsätzlich keine Anpassung hinsichtlich des Proxy oder fehlender Adminrechte notwendig.
+Für eine reine Installation von *3dgan-release* [[WU16]](Quellenangaben) auf einem freien Rechner mit Ubuntu 18.04 ist grundsätzlich keine Anpassung hinsichtlich des Proxy oder fehlender Adminrechte notwendig.
 
 Die im Folgenden gezeigten Installationsschritte wurden in einer VM getestet, aufgrund dessen Rechenleistung aber nicht weiter verfolgt.
 
@@ -110,14 +110,14 @@ Die im Folgenden gezeigten Installationsschritte wurden in einer VM getestet, au
 	1. `pip install numpy matplotlib scipy vtk=5.10.1`
 	1. `python visualize.py output/chair.mat -u 0.9 -t 0.1 -i 1 -mc 2`
 
-Im Vergleich zu den von den Autoren von *3dgan-release* [[WU16]](Dokumentation/Quellenangaben) vorgeschlagenen Schritten wurden die folgenden Anpassungen vorgenommen:
+Im Vergleich zu den von den Autoren von *3dgan-release* [[WU16]](Quellenangaben) vorgeschlagenen Schritten wurden die folgenden Anpassungen vorgenommen:
 
 - Da die Bibliothek `libmatio2` nicht in der apt-repo von Ubuntu 18.04 ist, wurde stattdessen die neuere Version `libmatio4` verwendet.
 - Die neue Version `libmatio4` wird nicht direkt gefunden, weshalb eine zusätzliche Verlinkung erforderlich ist. Diese wurde mithilfe von `ln -s /usr/lib/x86_64-linux-gnu/libmatio.so.4 /usr/lib/x86_64-linux-gnu/libmatio.so` vorgenommen und als [Pull Request](https://github.com/soumith/matio-ffi.torch/pull/30) an den Autor der `matio`-Bibliothek kommuniziert. 
 - In den Installationsanleitungen wurden nicht alle zu installierenden Pakete genannt, so mussten git, build-essentials und weitere nach der jeweiligen Fehlermeldung nachträglich installiert werden. 
 
 ## 2.5) Installation von 3D-IWGAN
-Die neuere Implementierung von Edward Smith *3D-IWGAN* [[SM17]](Dokumentation/Quellenangaben) basiert auf Tensorflow und verspricht zudem, bessere Ergebnisse zu liefern als das vorherige auf Torch basierte *3dgan-release* [[WU16]](Dokumentation/Quellenangaben) Projekt.
+Die neuere Implementierung von Edward Smith *3D-IWGAN* [[SM17]](Quellenangaben) basiert auf Tensorflow und verspricht zudem, bessere Ergebnisse zu liefern als das vorherige auf Torch basierte *3dgan-release* [[WU16]](Quellenangaben) Projekt.
 
 Das Dockerfile für den Container basiert ebenfalls auf dem selben Base-Image und kann bis zu den torch-spezifschen Stellen übernommen werden. Zur Installation von Python und Tensorflow sowie zum initialisieren der Projektdateien sind die folgenden Schritte erforderlich:
 
@@ -136,7 +136,7 @@ Es wurde getestet, ob bereits während dem Build des Containers ein erster Test 
 Damit die Ergebnisse des Trainings auf dem Host gespeichert werden können wurde zudem ein Tauschordner erstellt, der mithilfe des Run-Files synchronisiert wird (Volume Share). Hierbei ist aufgefallen, dass Dateien im Shared Folder dem Nutzer des Docker Containers ("root") gehören, weshalb sie ohne Admin-Rechte nur vom Container aus gelöscht/bearbeitet werden können. Um dieses Problem zu umgehen, müssen die Datei-Zugriffsrechte vom Container aus entsprechend modifiziert werden, beispielsweise mit dem Befehl `chmod -R 777 *`.
 
 ## 2.6) Installation des coms-project
-Das *coms-projects* [[RP17]](Dokumentation/Quellenangaben) kann ähnlich wie das im vorigen Abschnitt beschriebene  *3D-IWGAN* [[SM17]](Dokumentation/Quellenangaben) installiert werden. Das hierfür auszuführende Dockerfile befindet sich im Repository im Ordner *lfm_coms*.
+Das *coms-projects* [[RP17]](Quellenangaben) kann ähnlich wie das im vorigen Abschnitt beschriebene  *3D-IWGAN* [[SM17]](Quellenangaben) installiert werden. Das hierfür auszuführende Dockerfile befindet sich im Repository im Ordner *lfm_coms*.
 
 Da an den heruntergeladenen Projektdateien einige Änderungen vorgenommen werden mussten, werden diese diesmal nicht innerhalb des Dockerfiles vorgenommen, sondern mithilfe eines Ordners in den Container inkludiert. Die modifizierten Dateien befinden sich im Repository im Ordner *lfm_coms/include*.
 
@@ -150,7 +150,7 @@ Die Demo „Synthesize chairs with pre-sampled demo inputs and a CPU“ kann mit
 Dieses kann wie in 5) beschrieben visualisiert werden.
 
 ## 3.2) Training von 3D-IWGAN
-Zur Generierung von Objekten im *3D-IWGAN* [[SM17]](Dokumentation/Quellenangaben) Projekt muss zunächst das Modell trainiert werden. Hierfür kann der folgende Befehl genutzt werden:
+Zur Generierung von Objekten im *3D-IWGAN* [[SM17]](Quellenangaben) Projekt muss zunächst das Modell trainiert werden. Hierfür kann der folgende Befehl genutzt werden:
 
 ```
 cd ~/3dIWGAN/3D-Generation/ && python IWGAN_own.py --name "trainedChairs" --data "data/train/chair" && cd .. && cp -R 3D-Generation 3D-Generation_shared
@@ -175,12 +175,12 @@ Die 256 Einträge entsprechen der Batch-Size. Auch die Savepoints des Skripts ha
 ![1495](resources/1495.png)
 
 ## 3.3) Training von coms-project
-Die Schritte, die zum Training des *coms-projects* [[RP17]](Dokumentation/Quellenangaben) sowie zur Generierung von 3D-Modellen mit diesem erforderlich sind, sind auf der Wiki-Seite "[Interpolation](Dokumentation/Interpolation)" aufgeführt. So können die einzelnen Schritte besser in den Gesamtkontext der finalen Version eingeordnet werden.
+Die Schritte, die zum Training des *coms-projects* [[RP17]](Quellenangaben) sowie zur Generierung von 3D-Modellen mit diesem erforderlich sind, sind auf der Wiki-Seite "[Interpolation](Interpolation)" aufgeführt. So können die einzelnen Schritte besser in den Gesamtkontext der finalen Version eingeordnet werden.
 
 # 4) Interpolation
 
 ## 4.1) Interpolation von 3DIWGAN-Modellen mit dem coms-project Interpolations-Code
-In diesem Experiment wurde geprüft, ob mit *3D-IWGAN* [[SM17]](Dokumentation/Quellenangaben) generierte Objekte mit dem Skript des *coms-projects* [[RP17]](Dokumentation/Quellenangaben) interpoliert werden können.
+In diesem Experiment wurde geprüft, ob mit *3D-IWGAN* [[SM17]](Quellenangaben) generierte Objekte mit dem Skript des *coms-projects* [[RP17]](Quellenangaben) interpoliert werden können.
 
 Hierfür muss man folgende Schritte durchführen:
 
@@ -212,7 +212,7 @@ Beispielhafte Zwischenschritte:
 
 
 ## 4.2) Interpolation komplett mit coms-project
-Die Schritte, die zur Interpolation von mit dem *coms-project* [[RP17]](Dokumentation/Quellenangaben) generierten 3D-Modellen erforderlich sind, sind auf der Wiki-Seite "[Interpolation](Dokumentation/Interpolation)" aufgeführt. So können die einzelnen Schritte besser in den Gesamtkontext der finalen Version eingeordnet werden.
+Die Schritte, die zur Interpolation von mit dem *coms-project* [[RP17]](Quellenangaben) generierten 3D-Modellen erforderlich sind, sind auf der Wiki-Seite "[Interpolation](Interpolation)" aufgeführt. So können die einzelnen Schritte besser in den Gesamtkontext der finalen Version eingeordnet werden.
 
 In diesem Experiment konnte erfolgreich eine Interpolation zwischen zwei 3D-Objekten erzielt werden.
 
@@ -226,7 +226,7 @@ Zur Visualisierung der im Container generierten Dateien muss im Container OpenGL
 2. Um innerhalb des Containers OpenGL-Bibliotheken (LibGL) verwenden zu können, muss als Root-Image des Containers `nvidia/cudagl:9.0-base` statt `nvidia/cuda:9.0-base` verwendet werden.
 
 ## 5.2) Visualisierung von .mat 3D-Objekten mit vtk
-Zur Visualisierung der mit *3dgan-release* [[WU16]](Dokumentation/Quellenangaben) generierten .mat Dateien kann das vom selben Projekt mitgelieferte Skript `visualize.py` verwendet werden, das die GUI-Bibliothek vtk verwendet.
+Zur Visualisierung der mit *3dgan-release* [[WU16]](Quellenangaben) generierten .mat Dateien kann das vom selben Projekt mitgelieferte Skript `visualize.py` verwendet werden, das die GUI-Bibliothek vtk verwendet.
 
 Nach Aufruf des Skripts mit dem folgenden Befehl wird ein interaktiver 3D-Viewer gestartet:
 
