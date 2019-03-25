@@ -8,7 +8,7 @@ Zeigt einen mit sehr wenigen Epochen während des Docker-Container-Builds traini
 1. `python /root/3dgan/visualization/python/visualize.py /root/3dgan/output/chair_demo.mat -u 0.9 -t 0.1 -i 1 -mc 2`
 
 # Quickstart: 3D Chair Generation (3dgan-release, Torch)
-Generiert beispielhafte Stühle mit *3dgan-release* [[WU16]](Dokumentation/Quellenangaben) und GPU-Unterstützung.
+Generiert beispielhafte Stühle mit *3dgan-release* [[WU16]](Quellenangaben) und GPU-Unterstützung.
 
 1. `cd lfm_base`
 1. `source ./prepare_host`
@@ -19,7 +19,7 @@ Generiert beispielhafte Stühle mit *3dgan-release* [[WU16]](Dokumentation/Quell
 Details siehe [Entwicklungsverlauf](Entwicklungsverlauf)
 
 # Quickstart: 3D Chair Generation (3D-IWGAN, Tensorflow)
-Generiert beispielhafte Stühle mit *3D-IWGAN* [[SM17]](Dokumentation/Quellenangaben) und GPU-Unterstützung.
+Generiert beispielhafte Stühle mit *3D-IWGAN* [[SM17]](Quellenangaben) und GPU-Unterstützung.
 
 1. `cd lfm_tensorflow`
 1. `source ./prepare_host`
@@ -30,7 +30,7 @@ Generiert beispielhafte Stühle mit *3D-IWGAN* [[SM17]](Dokumentation/Quellenang
 Details siehe [Entwicklungsverlauf](Entwicklungsverlauf)
 
 # Quickstart: 3D Chair Generation & Interpolation (coms-project)
-Generiert beispielhafte Stühle mit *coms-projects* [[RP17]](Dokumentation/Quellenangaben) und GPU-Unterstützung, interpoliert zwischen zwei dieser Stühle, speichert die interpolierten 3D-Objekte und öffnet ein Programm zum Betrachten dieser.
+Generiert beispielhafte Stühle mit *coms-projects* [[RP17]](Quellenangaben) und GPU-Unterstützung, interpoliert zwischen zwei dieser Stühle, speichert die interpolierten 3D-Objekte und öffnet ein Programm zum Betrachten dieser.
 
 1. `cd lfm_coms`
 1. `source ./prepare_host`
