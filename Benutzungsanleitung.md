@@ -16,7 +16,7 @@ Generiert beispielhafte Stühle mit *3dgan-release* [[WU16]](Dokumentation/Quell
 1. `./run.sh`
 1. `cd ~/3dgan && th main.lua -gpu 0 -class chair`
 
-Details siehe [Entwicklungsverlauf](Dokumentation/Entwicklungsverlauf)
+Details siehe [Entwicklungsverlauf](Entwicklungsverlauf)
 
 # Quickstart: 3D Chair Generation (3D-IWGAN, Tensorflow)
 Generiert beispielhafte Stühle mit *3D-IWGAN* [[SM17]](Dokumentation/Quellenangaben) und GPU-Unterstützung.
@@ -27,7 +27,7 @@ Generiert beispielhafte Stühle mit *3D-IWGAN* [[SM17]](Dokumentation/Quellenang
 1. `./run.sh`
 1. `cd ~/3dIWGAN/3D-Generation/ && python 32-3D-IWGan.py --name "lfmTestChair" --data "data/train/chair" -e 1500`
 
-Details siehe [Entwicklungsverlauf](Dokumentation/Entwicklungsverlauf)
+Details siehe [Entwicklungsverlauf](Entwicklungsverlauf)
 
 # Quickstart: 3D Chair Generation & Interpolation (coms-project)
 Generiert beispielhafte Stühle mit *coms-projects* [[RP17]](Dokumentation/Quellenangaben) und GPU-Unterstützung, interpoliert zwischen zwei dieser Stühle, speichert die interpolierten 3D-Objekte und öffnet ein Programm zum Betrachten dieser.
@@ -38,4 +38,4 @@ Generiert beispielhafte Stühle mit *coms-projects* [[RP17]](Dokumentation/Quell
 1. `./run.sh`
 1. `cd ~/include/ && ./interpolation.sh`
 
-Details siehe [Interpolation](Dokumentation/Interpolation)
+Details siehe [Interpolation](Interpolation)
