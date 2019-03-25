@@ -3,7 +3,7 @@
 Ein GAN ist ein künstliches Neuronales Netz, bestehend aus zwei Teilen:
 
 ![gan_discriminator_generator](resources/gan_discriminator_generator.JPG)
-(nach [[WI18]](Dokumentation/Quellenangaben))
+(nach [[WI18]](Quellenangaben))
 
 ### Generative Model G
 Generiert neue Daten aus zufälligem Rauschen heraus. Wird mit der Zeit besser darin Daten zu generieren, die ähnlich wie ein Trainingssatz sind, da es Rückmeldung vom Diskriminator bekommt, wie gut der Fake war. 
