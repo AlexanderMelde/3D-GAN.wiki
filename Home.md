@@ -16,10 +16,10 @@ sowie ausführlich in diesem Wiki dokumentiert.
 | Jonas Harlacher | [hajo1034@hs-karlsruhe.de](mailto:hajo1034@hs-karlsruhe.de) | [jonasmaxharlacher@gmail.com](mailto:jonasmaxharlacher@gmail.com) | 
 
 ## Dokumentation
-1. [Aufgabenstellung](Dokumentation/Aufgabenstellung)
-1. [Benutzungsanleitung](Dokumentation/Benutzungsanleitung)
-1. [Einarbeitung](Dokumentation/Einarbeitung)
-1. [Entwicklungsverlauf](Dokumentation/Entwicklungsverlauf)
-1. [Interpolation](Dokumentation/Interpolation)
-1. [Projektmanagement](Dokumentation/Projektmanagement)
-1. [Quellenangaben](Dokumentation/Quellenangaben)
+1. [Aufgabenstellung](Aufgabenstellung)
+1. [Benutzungsanleitung](Benutzungsanleitung)
+1. [Einarbeitung](Einarbeitung)
+1. [Entwicklungsverlauf](Entwicklungsverlauf)
+1. [Interpolation](Interpolation)
+1. [Projektmanagement](Projektmanagement)
+1. [Quellenangaben](Quellenangaben)
