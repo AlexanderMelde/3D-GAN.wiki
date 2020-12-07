@@ -20,7 +20,7 @@ Um die Auswahl weiter einzuschränken wurde überprüft, mit welchen Betriebssys
 # 2) Einrichtung der Entwicklungsumgebung
 Bei der Einrichtung des Desktop-PCs im LfM fiel auf, dass für Teile des Installationsverfahrens Adminrechte auf dem PC erforderlich sind. Um weniger Sicherheitsrisiken einzugehen wurde in Kooperation mit einem Admin das Containerisierungstool Docker auf den PC installiert und die Autoren bekamen die Genehmigung, Docker zu benutzen.
 
-Um die Grafikkarte auch innerhalb des Containers direkt ansprechen zu können, wurde zudem das Programm [nvidia-docker](https://github.com/NVIDIA/nvidia-docker) installiert. Da auf dem Host-PC die Grafikframeworks CUDA](https://developer.nvidia.com/cuda-downloads) und CuDNN noch nicht installiert waren, wurden auch diese in Kooperation mit dem Admin installiert.
+Um die Grafikkarte auch innerhalb des Containers direkt ansprechen zu können, wurde zudem das Programm [nvidia-docker](https://github.com/NVIDIA/nvidia-docker) installiert. Da auf dem Host-PC die Grafikframeworks [CUDA](https://developer.nvidia.com/cuda-downloads) und CuDNN noch nicht installiert waren, wurden auch diese in Kooperation mit dem Admin installiert.
 
 Ein weiterer Vorteil, der durch die Verwendung von Docker entsteht, ist die hohe Nachvollziehbarkeit aller ausgeführten Befehle.
 
