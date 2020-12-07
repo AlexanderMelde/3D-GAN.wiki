@@ -85,7 +85,7 @@ blender -b --python  blenderLoadNpy.py -- lfmTest_4200_intpol_2_4__interpolated_
 
 ```
 
-![Blender Visualisierung (model.mp4)](resources/model.mp4)
+![Blender Visualisierung](resources/model.mp4) [model.mp4](resources/model.mp4)
 
 | [1912chair02_14600_intpol_2_4__interpolated_results.npy](https://anonfile.com/L1Yemfofb5/1912chair02_14600_intpol_2_4_interpolated_results_npy) | [lfmTest4200_intpol_2_4__interpolated_results.npy](https://anonfile.com/HdX6b4o4b2/lfmTest4200_intpol_2_4_interpolated_results_npy) |
 | ------ | ------ |
